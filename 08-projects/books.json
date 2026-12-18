@@ -1,0 +1,9 @@
+[
+    {
+        "type": "Book",
+        "title": "King",
+        "author": "is dead",
+        "isbn": "9743",
+        "available": false
+    }
+]
